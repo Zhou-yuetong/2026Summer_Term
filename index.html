@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>贪吃蛇（Canvas）</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>贪吃蛇</h1>
+    <div class="hud">
+      <div class="left">
+        <div>分数: <span id="score">0</span></div>
+        <div>等级: <span id="level">1</span></div>
+        <div>最高分: <span id="highscore">0</span></div>
+      </div>
+      <div class="right">
+        <button id="soundBtn">🔊</button>
+        <button id="pauseBtn">暂停</button>
+        <button id="startBtn">开始 / 重置</button>
+      </div>
+    </div>
+    <canvas id="game" width="400" height="400"></canvas>
+    <p class="hint">方向键 或 WASD 控制。吃到食物蛇蛇会变长并逐步加速。</p>
+    <div id="overlay" class="overlay hidden">
+      <div class="overlay-box">
+        <h2 id="overlay-title">游戏结束</h2>
+        <p id="overlay-msg">得分: <span id="overlay-score">0</span></p>
+        <p>最高分: <span id="overlay-highscore">0</span></p>
+        <button id="overlay-restart">重新开始</button>
+      </div>
+    </div>
+    <div id="toast" class="toast hidden">第 1 关</div>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+:root{--bg:#111;--grid:#222;--snake:#6ee7b7;--food:#ff6b6b}
+*{box-sizing:border-box;font-family:Segoe UI,system-ui,Arial}
+body{margin:0;background:linear-gradient(180deg,#0b1220,#08101a);color:#e6eef8;display:flex;min-height:100vh;align-items:center;justify-content:center}
+.container{width:460px;text-align:center;position:relative}
+h1{margin:0 0 8px;font-size:24px}
+.hud{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+button{background:#1f6feb;border:0;padding:8px 12px;color:white;border-radius:6px;cursor:pointer}
+canvas{display:block;background:#000;border-radius:8px;margin:0 auto;box-shadow:0 6px 18px rgba(0,0,0,.6)}
+.hint{font-size:12px;color:#9fb0c8;margin-top:8px}
+
+.overlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(2,6,10,0.55)}
+.overlay.hidden{display:none}
+.overlay-box{position:relative;background:linear-gradient(180deg,#08121a,#0b1724);padding:20px;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.6);width:320px;max-width:90%}
+.overlay-box h2{margin:0 0 8px}
+.overlay-box p{margin:0 0 12px}
+.overlay-box button{width:100%;padding:10px}
+
+.hud div{margin-right:8px}
+
+.hud{display:flex;justify-content:space-between;align-items:center}
+.hud .left{display:flex;gap:12px;align-items:center}
+.hud .right{display:flex;gap:8px}
+
+.hud button#soundBtn{padding:6px 8px;font-size:16px}
+
+.toast{position:absolute;left:50%;transform:translateX(-50%);top:110px;background:rgba(12,18,26,0.9);color:#cfeef0;padding:8px 12px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.5)}
+.toast.hidden{display:none}
+
+
