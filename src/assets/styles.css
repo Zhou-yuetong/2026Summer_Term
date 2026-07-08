@@ -1,0 +1,68 @@
+:root {
+  color-scheme: dark;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  background: #050b1f;
+  color: #f5f7ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+  margin: 0;
+  background: radial-gradient(circle at top left, rgba(38, 153, 255, 0.13), transparent 26%),
+    radial-gradient(circle at top right, rgba(20, 255, 241, 0.1), transparent 22%),
+    #020713;
+}
+
+body {
+  color: #e3ecff;
+  background-color: #020713;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.dashboard-screen {
+  width: 100%;
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.panel {
+  background: rgba(8, 24, 54, 0.88);
+  border: 1px solid rgba(85, 197, 255, 0.14);
+  border-radius: 16px;
+  box-shadow: 0 24px 80px rgba(0, 13, 53, 0.28);
+}
+
+.panel-padding {
+  padding: 20px;
+}
+
+.grid-gap {
+  gap: 20px;
+}
+
+@media (max-width: 1280px) {
+  .dashboard-screen {
+    padding: 16px;
+  }
+}
